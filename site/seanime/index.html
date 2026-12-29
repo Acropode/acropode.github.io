@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Seanime extensions | Acropode</title>
+    <meta
+      name="description"
+      content="Browse Acropode extensions for Seanime: manga providers and online streaming."
+    />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://acropode.github.io/seanime/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Acropode" />
+    <meta property="og:title" content="Seanime extensions | Acropode" />
+    <meta
+      property="og:description"
+      content="Browse Acropode extensions for Seanime: manga providers and online streaming."
+    />
+    <meta property="og:url" content="https://acropode.github.io/seanime/" />
+    <meta property="og:image" content="https://acropode.github.io/assets/icon.png" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#101a2b" media="(prefers-color-scheme: dark)" />
+
+    <link rel="icon" href="/assets/icon.png" />
+    <link rel="stylesheet" href="/css/style.css" />
+
+    <script>
+      try {
+        document.documentElement.dataset.theme = sessionStorage.theme || "";
+      } catch {}
+    </script>
+
+    <script type="module" src="/js/main.js"></script>
+
+    <noscript>
+      <style>
+        .loading {
+          display: none;
+        }
+      </style>
+    </noscript>
+  </head>
+
+  <body>
+    <header></header>
+
+    <div id="install" popover></div>
+
+    <main data-app="seanime">
+      <h1 class="sub">Seanime extensions</h1>
+      <p class="loading">Loading extensions…</p>
+      <noscript>
+        <p>
+          JavaScript is required to list the extensions. Repository:
+          <a href="https://raw.githubusercontent.com/Acropode/extensions/main/seanime.json">seanime.json</a>
+        </p>
+      </noscript>
+    </main>
+
+    <footer></footer>
+  </body>
+</html>
