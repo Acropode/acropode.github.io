@@ -13,6 +13,7 @@ document.querySelector("header").innerHTML = `
     Acropode
   </a>
   <nav>
+    <a class="btn" href="https://github.com/acropode/extensions-source" target="_blank" rel="noopener">Contribute</a>
     <button popovertarget="install">How to install</button>
     <button id="theme" aria-label="Switch theme">
       <span class="icon moon"></span>
